@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KTDEVLOMENT | Software & Technology</title>
+<meta name="description" content="KTDEVLOMENT yazılım, bilgisayar teknik servis ve teknoloji çözümleri.">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1510'/%3E%3Ctext x='50' y='65' font-size='43' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2339ff88'%3EKT%3C/text%3E%3C/svg%3E">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080d0a;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0c130f;
+  border-bottom: 1px solid #1e3929;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #39ff88;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #39ff88;
+}
+
+.hero {
+  min-height: 680px;
+  padding: 100px 9%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #080d0a 5%, rgba(8,13,10,.88) 45%, rgba(8,13,10,.25)),
+    url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.tag {
+  color: #39ff88;
+  letter-spacing: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: clamp(43px, 7vw, 76px);
+  line-height: 1.1;
+  margin: 25px 0;
+}
+
+h1 span {
+  color: #39ff88;
+}
+
+.hero p {
+  color: #c0c9c3;
+  line-height: 1.9;
+  font-size: 17px;
+  max-width: 580px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 16px 27px;
+  background: #39ff88;
+  color: #07110a;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 100px 9%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.title h2 {
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.title p {
+  color: #9ca9a0;
+  line-height: 1.8;
+}
+
+.about {
+  background: #0d1510;
+  text-align: center;
+}
+
+.about p {
+  color: #b8c3bb;
+  max-width: 800px;
+  margin: auto;
+  line-height: 2;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: #101a13;
+  border: 1px solid #254832;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #39ff88;
+  box-shadow: 0 0 25px #39ff881c;
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 28px;
+}
+
+.card h3 {
+  color: #39ff88;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #aab5ad;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.technology {
+  background: #0d1510;
+}
+
+.technology img {
+  width: 100%;
+  max-height: 430px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid #254832;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: #aab5ad;
+  margin-top: 18px;
+}
+
+footer {
+  background: #0c130f;
+  border-top: 1px solid #254832;
+  padding: 30px;
+  text-align: center;
+  color: #829087;
+}
+
+footer span {
+  color: #39ff88;
+}
+
+@media(max-width: 800px) {
+  header {
+    height: auto;
+    padding: 22px 5%;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    min-height: 570px;
+    padding: 85px 7%;
+    background-position: center;
+  }
+
+  section {
+    padding: 75px 7%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .title h2 {
+    font-size: 30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KT<span>DEVLOMENT.</span></div>
+
+  <nav>
+    <a href="#home">Ana Sayfa</a>
+    <a href="#about">Hakkımızda</a>
+    <a href="#services">Hizmetler</a>
+    <a href="#technology">Teknoloji</a>
+    <a href="#contact">İletişim</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">SOFTWARE • TECHNOLOGY • IT</div>
+
+    <h1>
+      Geleceği<br>
+      <span>Teknolojiyle</span><br>
+      Şekillendiriyoruz.
+    </h1>
+
+    <p>
+      KTDEVLOMENT ile yazılım çözümleri, bilgisayar teknik servis
+      ve teknoloji hizmetlerinde profesyonel çözümler.
+    </p>
+
+    <a href="#services" class="btn">Hizmetlerimizi Keşfet ↗</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="title">
+    <div class="tag">KTDEVLOMENT</div>
+    <h2>Teknolojide Güvenilir Çözüm Ortağınız</h2>
+  </div>
+
+  <p>
+    Teknoloji dünyasında ihtiyaçlarınıza yönelik yazılım,
+    bilgisayar bakım ve teknik servis çözümleri sunuyoruz.
+    Amacımız kaliteli hizmeti modern teknolojiyle buluşturmak.
+  </p>
+</section>
+
+<section id="services">
+  <div class="title">
+    <div class="tag">HİZMETLERİMİZ</div>
+    <h2>Size Nasıl Yardımcı Olabiliriz?</h2>
+    <p>İhtiyacınıza uygun teknoloji çözümleri.</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Bilgisayar başında yazılım geliştiren kişi">
+      <div class="card-content">
+        <h3>Yazılım & Program Kurulumu</h3>
+        <p>
+          İhtiyacınıza uygun yazılım kurulumu,
+          program desteği ve teknik çözümler.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=900&q=85" alt="Bilgisayar donanım ve teknik servis">
+      <div class="card-content">
+        <h3>PC Tamiri & Teknik Servis</h3>
+        <p>
+          Bilgisayar bakım, donanım kontrolü,
+          arıza tespiti ve onarım hizmetleri.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85" alt="Dizüstü bilgisayar">
+      <div class="card-content">
+        <h3>Bilgisayar & Teknoloji Satışı</h3>
+        <p>
+          Bilgisayarlar ve teknoloji ürünleri
+          için satış ve ürün desteği.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="technology" id="technology">
+  <div class="title">
+    <div class="tag">MODERN TECHNOLOGY</div>
+    <h2>Teknolojinin Gücünü Keşfedin</h2>
+    <p>Profesyonel çalışma, modern çözümler ve güçlü teknoloji.</p>
+  </div>
+
+  <img
+    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=85"
+    alt="Modern teknoloji ofisinde çalışan yazılım ekibi">
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">İLETİŞİM</div>
+  <h2>Projenizi Birlikte Gerçekleştirelim.</h2>
+  <p>Hizmetlerimiz hakkında bilgi almak için bizimle iletişime geçin.</p>
+  <a class="btn" href="mailto:EMAIL_ADRESI_BURAYA">E-posta Gönder ↗</a>
+</section>
+
+</main>
+
+<footer>
+  © 2026 <span>KTDEVLOMENT</span> | Tüm hakları saklıdır.
+</footer>
+
+</body>
+</html>
